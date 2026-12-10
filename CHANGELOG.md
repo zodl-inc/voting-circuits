@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Changed
+
+- Moved the LRZ backend to the librustzcash NU8 pre-releases: `orchard`
+  `=0.17.0-pre.0` and, for `lrz-validator`, `zcash_primitives` `=0.32.0-pre.0`.
+  The circuits and the three verification-key fingerprints are unchanged.
+  The default backend is unchanged. A consumer of the LRZ backend must use
+  the same `orchard` release.
+
 ## v0.14.0
 
 ### Changed
