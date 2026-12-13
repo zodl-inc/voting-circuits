@@ -67,3 +67,10 @@ required-features = ["unstable-internal-api"]
 [workspace]
 resolver = "2"
 members = ["voting-crypto-deps"]
+
+# The `lrz-validator` feature takes `zcash_primitives` from the librustzcash revision that
+# `zcash_voting` and `zakura-wallet-lib` pin. The other librustzcash crates follow it by path.
+# Cargo ignores this section in a dependency, so a consumer repeats the entry in its own
+# workspace root.
+[patch.crates-io]
+zcash_primitives = { git = "https://github.com/zcash/librustzcash", rev = "e7a3eb012edcce3368ea7e6970ae9751a641ec44" }
