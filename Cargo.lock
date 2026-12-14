@@ -499,7 +499,7 @@ checksum = "252afb9ae5eaa683babdc6a068b3f5726eb19e05070c731f9b2a23a7c3e8ed34"
 [[package]]
 name = "equihash"
 version = "0.3.1"
-source = "git+https://github.com/zcash/librustzcash?rev=e7a3eb012edcce3368ea7e6970ae9751a641ec44#e7a3eb012edcce3368ea7e6970ae9751a641ec44"
+source = "git+https://github.com/zcash/librustzcash?rev=d067be10aa638488749d715bc5d09df71a4dd7d3#d067be10aa638488749d715bc5d09df71a4dd7d3"
 dependencies = [
  "blake2b_simd",
  "corez",
@@ -2209,7 +2209,7 @@ dependencies = [
 [[package]]
 name = "zcash_encoding"
 version = "0.6.0"
-source = "git+https://github.com/zcash/librustzcash?rev=e7a3eb012edcce3368ea7e6970ae9751a641ec44#e7a3eb012edcce3368ea7e6970ae9751a641ec44"
+source = "git+https://github.com/zcash/librustzcash?rev=d067be10aa638488749d715bc5d09df71a4dd7d3#d067be10aa638488749d715bc5d09df71a4dd7d3"
 dependencies = [
  "corez",
  "hex",
@@ -2232,7 +2232,7 @@ dependencies = [
 [[package]]
 name = "zcash_primitives"
 version = "0.32.0-pre.1"
-source = "git+https://github.com/zcash/librustzcash?rev=e7a3eb012edcce3368ea7e6970ae9751a641ec44#e7a3eb012edcce3368ea7e6970ae9751a641ec44"
+source = "git+https://github.com/zcash/librustzcash?rev=d067be10aa638488749d715bc5d09df71a4dd7d3#d067be10aa638488749d715bc5d09df71a4dd7d3"
 dependencies = [
  "blake2b_simd",
  "corez",
@@ -2259,7 +2259,7 @@ dependencies = [
 [[package]]
 name = "zcash_protocol"
 version = "0.12.0-pre.1"
-source = "git+https://github.com/zcash/librustzcash?rev=e7a3eb012edcce3368ea7e6970ae9751a641ec44#e7a3eb012edcce3368ea7e6970ae9751a641ec44"
+source = "git+https://github.com/zcash/librustzcash?rev=d067be10aa638488749d715bc5d09df71a4dd7d3#d067be10aa638488749d715bc5d09df71a4dd7d3"
 dependencies = [
  "corez",
  "hex",
@@ -2307,7 +2307,7 @@ dependencies = [
 [[package]]
 name = "zcash_transparent"
 version = "0.13.0-pre.1"
-source = "git+https://github.com/zcash/librustzcash?rev=e7a3eb012edcce3368ea7e6970ae9751a641ec44#e7a3eb012edcce3368ea7e6970ae9751a641ec44"
+source = "git+https://github.com/zcash/librustzcash?rev=d067be10aa638488749d715bc5d09df71a4dd7d3#d067be10aa638488749d715bc5d09df71a4dd7d3"
 dependencies = [
  "bip32",
  "corez",

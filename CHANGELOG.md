@@ -6,7 +6,7 @@
 
 - Moved the LRZ backend to the librustzcash NU8 pre-releases: `orchard`
   `=0.17.0-pre.0` and, for `lrz-validator`, `zcash_primitives` `=0.32.0-pre.1`.
-  This workspace takes `zcash_primitives` from librustzcash `e7a3eb01` with a
+  This workspace takes `zcash_primitives` from librustzcash `d067be10` with a
   `[patch.crates-io]` entry, which a consumer repeats in its own workspace root.
   The circuits and the three verification-key fingerprints are unchanged.
   The default backend is unchanged. A consumer of the LRZ backend must use
