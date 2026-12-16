@@ -8,12 +8,15 @@
   and, for `lrz-validator`, `zcash_primitives` 0.32. The requirements are
   carets on the released versions, so a consumer resolves the same `orchard`
   0.17.0 as librustzcash `main` instead of the `=0.17.0-pre.0` pre-release.
-  This workspace takes `zcash_primitives` from librustzcash `46dd0a78` with a
+  This workspace takes `zcash_primitives` from librustzcash `3479db43` with a
   `[patch.crates-io]` entry, which a consumer repeats in its own workspace root;
   the entry can be dropped once the consumer's other librustzcash crates are on
-  crates.io. The circuits and the three verification-key fingerprints are
-  unchanged. The default backend is unchanged. A consumer of the LRZ backend
-  must use the same `orchard` release.
+  crates.io. Compared with the previous revision, the `pczt` Signer also checks
+  the note commitment of an output that carries a ZIP 374 `user_address`
+  (librustzcash PR #3696). The rest of what `3479db43` adds is ZeWIF import,
+  which voting does not use. The circuits and the three verification-key
+  fingerprints are unchanged. The default backend is unchanged. A consumer of
+  the LRZ backend must use the same `orchard` release.
 - `orchard` 0.17.0 changes its PCZT API against 0.17.0-pre.0, which a consumer
   sharing `orchard` types with the LRZ backend sees: `pczt::Bundle::anchor` is
   `None` for a deferred anchor (`anchor_deferred` is removed),
