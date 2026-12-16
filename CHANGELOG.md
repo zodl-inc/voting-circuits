@@ -8,7 +8,7 @@
   and, for `lrz-validator`, `zcash_primitives` 0.32. The requirements are
   carets on the released versions, so a consumer resolves the same `orchard`
   0.17.0 as librustzcash `main` instead of the `=0.17.0-pre.0` pre-release.
-  This workspace takes `zcash_primitives` from librustzcash `46dd0a78` with a
+  This workspace takes `zcash_primitives` from librustzcash `766afb2b` with a
   `[patch.crates-io]` entry, which a consumer repeats in its own workspace root;
   the entry can be dropped once the consumer's other librustzcash crates are on
   crates.io. The circuits and the three verification-key fingerprints are
