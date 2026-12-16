@@ -73,4 +73,4 @@ members = ["voting-crypto-deps"]
 # Cargo ignores this section in a dependency, so a consumer repeats the entry in its own
 # workspace root.
 [patch.crates-io]
-zcash_primitives = { git = "https://github.com/zcash/librustzcash", rev = "3479db432b4bf51a87d0d73c426c8963d82f7418" }
+zcash_primitives = { git = "https://github.com/zcash/librustzcash", rev = "794d6269c812870759240d6d3b0f301a5c6ec52e" }
