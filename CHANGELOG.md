@@ -9,10 +9,8 @@
   carets on the released versions, so a consumer resolves the same `orchard`
   0.17.0 as librustzcash `main` instead of the `=0.17.0-pre.0` pre-release.
   This workspace takes `zcash_primitives` 0.32.1 from crates.io, so it needs no
-  `[patch.crates-io]` entry. Compared with `3479db43`, the new revision changes only the
-  wallet crates (`zcash_client_backend`, `zcash_client_sqlite`) and adds the
-  `zip218` module to `zcash_protocol`; nothing voting-circuits uses changes.
-  The circuits and the three verification-key fingerprints are unchanged. The default backend is unchanged. A consumer of
+  `[patch.crates-io]` entry. The circuits and the three verification-key
+  fingerprints are unchanged. The default backend is unchanged. A consumer of
   the LRZ backend must use the same `orchard` release.
 - `orchard` 0.17.0 changes its PCZT API against 0.17.0-pre.0, which a consumer
   sharing `orchard` types with the LRZ backend sees: `pczt::Bundle::anchor` is
