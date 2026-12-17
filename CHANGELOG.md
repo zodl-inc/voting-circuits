@@ -8,10 +8,8 @@
   and, for `lrz-validator`, `zcash_primitives` 0.32. The requirements are
   carets on the released versions, so a consumer resolves the same `orchard`
   0.17.0 as librustzcash `main` instead of the `=0.17.0-pre.0` pre-release.
-  This workspace takes `zcash_primitives` from librustzcash `794d6269` with a
-  `[patch.crates-io]` entry, which a consumer repeats in its own workspace root;
-  the entry can be dropped once the consumer's other librustzcash crates are on
-  crates.io. Compared with `3479db43`, the new revision changes only the
+  This workspace takes `zcash_primitives` 0.32.1 from crates.io, so it needs no
+  `[patch.crates-io]` entry. Compared with `3479db43`, the new revision changes only the
   wallet crates (`zcash_client_backend`, `zcash_client_sqlite`) and adds the
   `zip218` module to `zcash_protocol`; nothing voting-circuits uses changes.
   The circuits and the three verification-key fingerprints are unchanged. The default backend is unchanged. A consumer of
