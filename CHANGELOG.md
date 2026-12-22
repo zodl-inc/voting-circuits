@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+### Changed
+
+- Moved the LRZ backend to the librustzcash NU8 releases: `orchard` 0.17
+  and, for `lrz-validator`, `zcash_primitives` 0.32. The requirements are
+  carets on the released versions, so a consumer resolves the same `orchard`
+  0.17.0 as librustzcash `main` instead of the `=0.17.0-pre.0` pre-release.
+  This workspace takes `zcash_primitives` 0.32.1 from crates.io, so it needs no
+  `[patch.crates-io]` entry. The circuits and the three verification-key
+  fingerprints are unchanged. The default backend is unchanged. A consumer of
+  the LRZ backend must use the same `orchard` release.
+- `orchard` 0.17.0 changes its PCZT API against 0.17.0-pre.0, which a consumer
+  sharing `orchard` types with the LRZ backend sees: `pczt::Bundle::anchor` is
+  `None` for a deferred anchor (`anchor_deferred` is removed),
+  `pczt::Updater::set_anchor` returns a `Result`, and
+  `pczt::Bundle::create_proof` refuses a spend whose witness does not match the
+  bundle's anchor. The circuits in this crate do not use these APIs.
+
 ## v0.14.0
 
 ### Changed
