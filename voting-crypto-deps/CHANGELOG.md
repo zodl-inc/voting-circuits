@@ -7,7 +7,8 @@
 - The LRZ backend uses `orchard` 0.17, and `lrz-validator` uses
   `zcash_primitives` `=0.33.0-pre.0`. That requirement is exact, because a
   pre-release promises no compatibility with the next one. The changelog of
-  `voting-circuits` says what a consumer sees. The default backend is unchanged.
+  `voting-circuits` says what changes for a consumer against `zcash_protocol`
+  0.12. The default backend is unchanged.
 
 ## v0.4.0
 
