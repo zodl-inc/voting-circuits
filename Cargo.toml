@@ -67,3 +67,13 @@ required-features = ["unstable-internal-api"]
 [workspace]
 resolver = "2"
 members = ["voting-crypto-deps"]
+
+# This workspace takes `zcash_primitives`, which only `lrz-validator` uses, from
+# a commit on librustzcash `main` that is not released yet. A patch works only
+# in the workspace that is built, and no consumer needs it: the crates also
+# build with the published version. A consumer of `lrz-validator` that wants
+# this code patches `zcash_primitives` and every other librustzcash crate that
+# it names itself, such as `zcash_protocol`, or it links two copies of them. A
+# released version replaces the entry.
+[patch.crates-io]
+zcash_primitives = { git = "https://github.com/zcash/librustzcash", rev = "c10877be9917a84733746c315507bb23fe33157e" }
