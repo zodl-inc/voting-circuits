@@ -4,14 +4,17 @@
 
 ### Changed
 
-- Moved the LRZ backend to the librustzcash NU8 releases: `orchard` 0.17
-  and, for `lrz-validator`, `zcash_primitives` 0.32. The requirements are
-  carets on the released versions, so a consumer resolves the same `orchard`
-  0.17.0 as librustzcash `main` instead of the `=0.17.0-pre.0` pre-release.
-  This workspace takes `zcash_primitives` 0.32.1 from crates.io, so it needs no
-  `[patch.crates-io]` entry. The circuits and the three verification-key
-  fingerprints are unchanged. The default backend is unchanged. A consumer of
-  the LRZ backend must use the same `orchard` release.
+- Moved the LRZ backend to the librustzcash NU8 crates: `orchard` 0.17 and,
+  for `lrz-validator`, `zcash_primitives` `=0.33.0-pre.0`. The `orchard`
+  requirement is a caret. The `zcash_primitives` requirement is exact, because
+  a pre-release promises no compatibility with the next one. The circuits and
+  the three verification-key fingerprints are unchanged. The default backend is
+  unchanged. A consumer of the LRZ backend must use the same `orchard` release.
+  A consumer of `lrz-validator` sees these changes in the librustzcash API
+  against `zcash_protocol` 0.12: `zcash_protocol::PoolType::Transparent` holds
+  a `TransparentPool`, `PoolType::TRANSPARENT` is gone, and
+  `default_tx_expiry_delta` and its constants moved from
+  `zcash_protocol::consensus` to `zcash_protocol::zip315`.
 - `orchard` 0.17.0 changes its PCZT API against 0.17.0-pre.0, which a consumer
   sharing `orchard` types with the LRZ backend sees: `pczt::Bundle::anchor` is
   `None` for a deferred anchor (`anchor_deferred` is removed),
