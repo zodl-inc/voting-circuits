@@ -113,6 +113,11 @@ pub mod rand {
         impl TryCryptoRng for OsRng {}
     }
 }
+#[cfg(any(feature = "vct", feature = "lrz-vct"))]
+mod curve;
+#[cfg(any(feature = "vct", feature = "lrz-vct"))]
+pub use curve::Pallas;
+
 #[cfg(feature = "validator")]
 pub use ::reddsa;
 #[cfg(feature = "sinsemilla")]

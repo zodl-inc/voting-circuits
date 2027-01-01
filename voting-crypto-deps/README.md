@@ -22,7 +22,10 @@ select just Pasta and the Halo2 gadgets facade from the default Zakura family:
 voting-crypto-deps = { version = "0.6", default-features = false, features = ["vct"] }
 ```
 
-The equivalent `lrz-vct` feature selects the LRZ packages. Individual default
+The equivalent `lrz-vct` feature selects the LRZ packages. Both features also
+export `Pallas`, which implements `voting_traits::VotingCurve` for the selected
+family. A program names this type once, to choose the backend of libraries that
+are generic over the trait. Individual default
 packages can also be selected with the clean `pasta`, `gadgets`, `poseidon`,
 `proofs`, `orchard`, `sinsemilla`, and `rand` features or their `lrz-*`
 counterparts. The default feature set and `lrz` aggregate include the matching

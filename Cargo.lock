@@ -1245,6 +1245,7 @@ dependencies = [
  "num-traits",
  "rand 0.10.2",
  "rand_xorshift",
+ "regex-syntax",
  "unarray",
 ]
 
@@ -1867,9 +1868,11 @@ dependencies = [
  "incrementalmerkletree 0.9.0",
  "orchard",
  "pasta_curves 0.6.1",
+ "proptest",
  "rand 0.10.2",
  "reddsa",
  "sinsemilla 0.2.0",
+ "voting-traits",
  "zakura-halo2-gadgets",
  "zakura-halo2-poseidon",
  "zakura-halo2-proofs",
@@ -1883,6 +1886,13 @@ dependencies = [
  "zcash_primitives",
  "zip32 0.2.1",
  "zip32 0.3.0",
+]
+
+[[package]]
+name = "voting-traits"
+version = "0.1.0"
+dependencies = [
+ "ff 0.14.0",
 ]
 
 [[package]]

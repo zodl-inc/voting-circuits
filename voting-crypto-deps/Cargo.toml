@@ -27,6 +27,7 @@ rand = ["dep:rand"]
 vct = [
     "pasta",
     "gadgets",
+    "dep:voting-traits",
 ]
 validator = [
     "default",
@@ -43,6 +44,7 @@ lrz-rand = ["dep:rand"]
 lrz-vct = [
     "lrz-pasta",
     "lrz-gadgets",
+    "dep:voting-traits",
 ]
 lrz = [
     "lrz-vct",
@@ -59,6 +61,8 @@ lrz-validator = [
 ]
 
 [dependencies]
+voting-traits = { path = "../voting-traits", version = "=0.1.0", optional = true }
+
 lrz-halo2-gadgets = { package = "halo2_gadgets", version = "0.6", optional = true, default-features = false }
 lrz-halo2-poseidon = { package = "halo2_poseidon", version = "0.2", optional = true }
 lrz-halo2-proofs = { package = "halo2_proofs", version = "0.4", optional = true, default-features = false, features = ["batch", "floor-planner-v1-legacy-pdqsort"] }
@@ -85,3 +89,7 @@ zip32 = { version = "0.2", optional = true }
 lrz-zip32 = { package = "zip32", version = "0.3", optional = true }
 zcash-note-encryption = { package = "zakura-note-encryption", version = "=7.0.1-rc.3", optional = true }
 lrz-zcash-note-encryption = { package = "zcash_note_encryption", version = "0.5", optional = true }
+
+[dev-dependencies]
+proptest = { version = "1", default-features = false, features = ["std"] }
+voting-traits = { path = "../voting-traits" }

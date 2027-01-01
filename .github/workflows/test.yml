@@ -59,6 +59,9 @@ jobs:
             exit 1
           fi
 
+      - name: Test default voting curve
+        run: cargo test --locked -p voting-traits -p voting-crypto-deps --no-default-features --features voting-crypto-deps/vct
+
       - name: Check default Zakura dependency graph
         run: |
           if cargo tree --locked -e normal --prefix none \
@@ -150,6 +153,9 @@ jobs:
             echo "Non-VCT package found in the LRZ VCT dependency graph"
             exit 1
           fi
+
+      - name: Test LRZ voting curve
+        run: cargo test --locked -p voting-traits -p voting-crypto-deps --no-default-features --features voting-crypto-deps/lrz-vct
 
       - name: Run IMT integration tests
         run: cargo test --locked --no-default-features --features lrz,unstable-internal-api --test imt_circuit_integration

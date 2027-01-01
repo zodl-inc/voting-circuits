@@ -1,0 +1,12 @@
+[package]
+name = "voting-traits"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.97"
+description = "Traits that separate the Zcash shielded-voting crates from a cryptography backend"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/valargroup/voting-circuits"
+readme = "README.md"
+
+[dependencies]
+ff = { version = "0.14", default-features = false }

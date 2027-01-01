@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Added
+
+- The crate `voting-traits`, with the trait `VotingCurve`. Libraries that are
+  generic over this trait need no cryptography backend.
+
 ## v0.17.0-rc.0 (2027-01-01)
 
 ### Changed

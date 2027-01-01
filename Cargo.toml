@@ -66,4 +66,4 @@ required-features = ["unstable-internal-api"]
 
 [workspace]
 resolver = "2"
-members = ["voting-crypto-deps"]
+members = ["voting-crypto-deps", "voting-traits"]

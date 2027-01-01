@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Added
+
+- `Pallas`, which implements `voting_traits::VotingCurve` for the selected
+  backend. It needs the feature `vct` or `lrz-vct`.
+
 ## v0.6.1-rc.3 (2026-12-18)
 
 ### Changed
