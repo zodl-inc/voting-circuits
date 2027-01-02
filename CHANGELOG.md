@@ -6,6 +6,8 @@
 
 - The crate `voting-traits`, with the trait `VotingCurve`. Libraries that are
   generic over this trait need no cryptography backend.
+- `voting_crypto_deps::Pallas`, which implements `VotingCurve` for the selected
+  backend. It needs the feature `vct` or `lrz-vct`.
 
 ## v0.17.0-rc.0 (2027-01-01)
 
